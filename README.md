@@ -6,6 +6,5 @@
 
 ### :zap: Actividad reciente
 
-<!--START_SECTION:activity-->
-
-<!--END_SECTION:activity-->
+<!--RECENT_ACTIVITY:start-->
+<!--END_SECTION:last_update-->
